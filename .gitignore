@@ -5,11 +5,21 @@ __pycache__/
 venv/
 env/
 
+# Environment files
+.env
+.env.*
+!.env.example
+
 # Jupyter
 .ipynb_checkpoints/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Build output
+build/
+dist/
+*.egg-info/
 
 # OS and editor files
 .DS_Store
